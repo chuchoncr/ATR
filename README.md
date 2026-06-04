@@ -3,6 +3,9 @@ Reporte de errores
 aunque lo primero que hago es correr el programa normalemnte para despues revisar el codiga en la linea que da error, luego utilizo el debug
 para revisar bien el programa.
 
+
+
+
 1.- el primer error es un SyntaxError: expected ':' en la linea 3 que se soluciona agrgarando los : al final, bastante comun.
 2.- habia un error en linea 25, suma no estaba dentro de la funcion for siendo un error de indentacion, se soluciono agragando 4 espacios.
 3.- el return no devolvia porque promedio tenia p mayuscula, solo la cambie a minuscula.
